@@ -8,13 +8,5 @@ export const projects = [
     demo: "",
     image: "/projects/rulplay.png",
   },
-  {
-    title: "Frutería Online",
-    description:
-      "Sitio web responsive desarrollado durante las prácticas con gestión de productos y diseño moderno.",
-    technologies: ["PHP", "HTML", "CSS"],
-    github: "https://github.com/Alejjann",
-    demo: "",
-    image: "/projects/fruteria.png",
-  },
+ 
 ];
