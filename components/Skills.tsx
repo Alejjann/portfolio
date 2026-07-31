@@ -4,14 +4,10 @@ import {
   FaReact,
   FaHtml5,
   FaCss3Alt,
-  FaJs,
   FaPhp,
   FaJava,
-  FaPython,
   FaGitAlt,
   FaGithub,
-  FaNodeJs,
-  FaFigma,
 } from "react-icons/fa";
 
 import {
@@ -19,28 +15,65 @@ import {
   SiTypescript,
   SiTailwindcss,
   SiMysql,
-  SiVercel,
 } from "react-icons/si";
 
 import { motion } from "framer-motion";
-
 const skills = [
-  { name: "React", icon: <FaReact size={42} />, color: "text-cyan-400" },
-  { name: "Next.js", icon: <SiNextdotjs size={42} />, color: "text-white" },
-  { name: "TypeScript", icon: <SiTypescript size={42} />, color: "text-blue-400" },
-  { name: "JavaScript", icon: <FaJs size={42} />, color: "text-yellow-400" },
-  { name: "HTML5", icon: <FaHtml5 size={42} />, color: "text-orange-500" },
-  { name: "CSS3", icon: <FaCss3Alt size={42} />, color: "text-blue-500" },
-  { name: "Tailwind", icon: <SiTailwindcss size={42} />, color: "text-cyan-300" },
-  { name: "PHP", icon: <FaPhp size={42} />, color: "text-indigo-400" },
-  { name: "Java", icon: <FaJava size={42} />, color: "text-red-400" },
-  { name: "Python", icon: <FaPython size={42} />, color: "text-yellow-300" },
-  { name: "MySQL", icon: <SiMysql size={42} />, color: "text-blue-400" },
-  { name: "Node.js", icon: <FaNodeJs size={42} />, color: "text-green-500" },
-  { name: "Git", icon: <FaGitAlt size={42} />, color: "text-orange-500" },
-  { name: "GitHub", icon: <FaGithub size={42} />, color: "text-white" },
-  { name: "Figma", icon: <FaFigma size={42} />, color: "text-pink-400" },
-  { name: "Vercel", icon: <SiVercel size={42} />, color: "text-white" },
+  {
+    name: "React",
+    icon: <FaReact size={42} />,
+    color: "text-cyan-400",
+  },
+  {
+    name: "Next.js",
+    icon: <SiNextdotjs size={42} />,
+    color: "text-white",
+  },
+  {
+    name: "TypeScript",
+    icon: <SiTypescript size={42} />,
+    color: "text-blue-400",
+  },
+  {
+    name: "HTML5",
+    icon: <FaHtml5 size={42} />,
+    color: "text-orange-500",
+  },
+  {
+    name: "CSS3",
+    icon: <FaCss3Alt size={42} />,
+    color: "text-blue-500",
+  },
+  {
+    name: "Tailwind CSS",
+    icon: <SiTailwindcss size={42} />,
+    color: "text-cyan-300",
+  },
+  {
+    name: "PHP",
+    icon: <FaPhp size={42} />,
+    color: "text-indigo-400",
+  },
+  {
+    name: "Java",
+    icon: <FaJava size={42} />,
+    color: "text-red-400",
+  },
+  {
+    name: "MySQL",
+    icon: <SiMysql size={42} />,
+    color: "text-blue-400",
+  },
+  {
+    name: "Git",
+    icon: <FaGitAlt size={42} />,
+    color: "text-orange-500",
+  },
+  {
+    name: "GitHub",
+    icon: <FaGithub size={42} />,
+    color: "text-white",
+  },
 ];
 
 export default function Skills() {
@@ -62,7 +95,7 @@ export default function Skills() {
         </p>
       </div>
 
-      <div className="mt-20 grid grid-cols-2 gap-6 md:grid-cols-4 lg:grid-cols-4">
+      <div className="mt-20 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
 
         {skills.map((skill, index) => (
 

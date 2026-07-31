@@ -109,7 +109,7 @@ export default function Hero() {
   transition={{ duration: 1 }}
 >
           <Image
-             src="/profile.jpg"
+             src="/profile_A.png"
              alt="Alejandro Díaz Oliva"
              width={420}
              height={420}
