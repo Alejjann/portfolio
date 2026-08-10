@@ -56,10 +56,6 @@ export default function Hero() {
 
 <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
 
-  <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 text-center">
-    <h3 className="text-2xl font-bold text-cyan-400">5+</h3>
-    <p className="mt-1 text-sm text-slate-400">Proyectos</p>
-  </div>
 
   <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 text-center">
     <h3 className="text-2xl font-bold text-cyan-400">DAW</h3>

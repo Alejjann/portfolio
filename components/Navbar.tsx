@@ -17,11 +17,15 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 30);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 30);
+    };
 
     window.addEventListener("scroll", onScroll);
 
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+    };
   }, []);
 
   return (
@@ -32,44 +36,57 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
-
-        <a href="#" className="text-2xl font-black">
-          Alejandro<span className="text-cyan-400"></span>
+      {/* NAVBAR PRINCIPAL */}
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
+        {/* LOGO */}
+        <a
+          href="#"
+          className="text-2xl font-black text-white"
+          onClick={() => setOpen(false)}
+        >
+          Alejandro
         </a>
 
-        <nav className="hidden gap-8 md:flex">
+        {/* MENÚ DESKTOP */}
+        <nav className="hidden items-center gap-8 md:flex">
           {links.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-slate-300 transition hover:text-cyan-400"
+              className="relative text-slate-300 transition duration-300 hover:text-cyan-400"
             >
               {link.name}
             </a>
           ))}
         </nav>
 
+        {/* BOTÓN MÓVIL */}
         <button
-          onClick={() => setOpen(!open)}
-          className="text-white md:hidden"
+          type="button"
+          onClick={() => setOpen((current) => !current)}
+          className="text-white transition hover:text-cyan-400 md:hidden"
+          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={open}
         >
-          {open ? <X size={28} /> : <Menu size={28} />}
+          {open ? <X size={30} /> : <Menu size={30} />}
         </button>
-
       </div>
 
+      {/* MENÚ MÓVIL */}
       {open && (
-        <div className="border-t border-slate-800 bg-slate-950 md:hidden">
-          {links.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              onClick={() => setOpen(false)}
-className="relative text-slate-300 transition duration-300 hover:text-cyan-400 after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-0 after:bg-cyan-400 after:transition-all after:duration-300 hover:after:w-full"            >
-              {link.name}
-            </a>
-          ))}
+        <div className="border-t border-slate-800 bg-slate-950/95 px-6 py-5 backdrop-blur-xl md:hidden">
+          <nav className="flex flex-col gap-2">
+            {links.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="rounded-xl px-4 py-3 text-base font-medium text-slate-300 transition duration-200 hover:bg-slate-900 hover:text-cyan-400"
+              >
+                {link.name}
+              </a>
+            ))}
+          </nav>
         </div>
       )}
     </header>
