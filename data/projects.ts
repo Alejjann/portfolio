@@ -8,5 +8,21 @@ export const projects = [
     demo: "",
     image: "/projects/rulplay.png",
   },
- 
+
+  {
+    title: "Flujo de tareas",
+    description:
+      "Aplicación web de gestión de tareas desarrollada para organizar y controlar la productividad personal. Permite crear, editar, eliminar y organizar tareas mediante diferentes estados, prioridades, etiquetas y fechas límite. Incluye búsqueda y filtros, calendario, estadísticas de productividad y un sistema de arrastrar y soltar para mover tareas entre estados.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "NextAuth",
+    ],
+    github: "https://github.com/Alejjann",
+    demo: "https://flujo-de-tareas.vercel.app",
+    image: "/projects/flowdesk.png",
+  },
 ];
