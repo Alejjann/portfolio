@@ -18,11 +18,9 @@ export default function Experience() {
     <section id="experience" className="mx-auto max-w-7xl px-6 py-28">
 
       <div className="text-center">
-        <p className="font-semibold uppercase tracking-[0.3em] text-cyan-400">
-          Experiencia
-        </p>
+        <p className="heading-eyebrow">Experiencia</p>
 
-        <h2 className="mt-4 text-5xl font-black">
+        <h2 className="font-display mt-4 text-4xl font-bold sm:text-5xl">
           Trayectoria Profesional
         </h2>
 
@@ -35,7 +33,7 @@ export default function Experience() {
 
         <div className="absolute left-4 top-0 h-full w-1 rounded bg-cyan-500/30 md:left-1/2 md:-translate-x-1/2" />
 
-        {experience.map((job, index) => (
+        {experience.map((job) => (
 
           <motion.div
             key={job.company}
@@ -46,9 +44,9 @@ export default function Experience() {
             className="relative mb-16"
           >
 
-            <div className="absolute left-2 top-8 h-5 w-5 rounded-full border-4 border-cyan-500 bg-slate-950 md:left-1/2 md:-translate-x-1/2" />
+            <div className="absolute left-2 top-8 h-5 w-5 rounded-full border-4 border-cyan-500 bg-slate-950 shadow-[0_0_20px_rgba(34,211,238,.5)] md:left-1/2 md:-translate-x-1/2" />
 
-            <div className="ml-12 rounded-3xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg md:ml-0 md:w-[45%]">
+            <div className="ml-12 rounded-3xl border border-slate-800 bg-slate-900/70 p-8 shadow-lg transition-colors duration-300 hover:border-cyan-400/40 md:ml-0 md:w-[45%]">
 
               <div className="flex items-center gap-3 text-cyan-400">
                 <Briefcase size={22} />

@@ -11,7 +11,7 @@ import FadeIn from "@/components/FadeIn";
 
 export default function Home() {
   return (
-    <main className="bg-slate-950 text-white">
+    <main className="relative z-10 text-white">
       <Navbar />
       <Hero />
       <About />

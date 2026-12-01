@@ -39,11 +39,9 @@ export default function Highlights() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-28">
       <div className="text-center">
-        <p className="font-semibold uppercase tracking-[0.3em] text-cyan-400">
-          Mi Perfil
-        </p>
+        <p className="heading-eyebrow">Mi Perfil</p>
 
-        <h2 className="mt-4 text-5xl font-black">
+        <h2 className="font-display mt-4 text-4xl font-bold sm:text-5xl">
           ¿Por qué trabajar conmigo?
         </h2>
 
@@ -63,9 +61,9 @@ export default function Highlights() {
             transition={{ delay: index * 0.1 }}
             viewport={{ once: true }}
             whileHover={{ y: -8 }}
-            className="rounded-3xl border border-slate-800 bg-slate-900/70 p-8"
+            className="rounded-3xl border border-slate-800 bg-slate-900/70 p-8 transition-colors duration-300 hover:border-cyan-400/40 hover:shadow-lg hover:shadow-cyan-500/10"
           >
-            <div className="mb-6 text-cyan-400">
+            <div className="mb-6 inline-flex rounded-2xl bg-cyan-500/10 p-3 text-cyan-400">
               {item.icon}
             </div>
 
