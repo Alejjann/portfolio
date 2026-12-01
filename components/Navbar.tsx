@@ -60,7 +60,7 @@ export default function Navbar() {
           className="font-display text-2xl font-bold text-white"
           onClick={() => setOpen(false)}
         >
-          Alejandro<span className="text-cyan-400">.</span>
+          Alejandro
         </a>
 
         <nav className="hidden items-center gap-1 md:flex">

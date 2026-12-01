@@ -25,7 +25,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-8 px-6 md:flex-row md:items-start md:justify-between">
         <div className="text-center md:text-left">
           <a href="#" className="font-display text-xl font-bold text-white">
-            Alejandro<span className="text-cyan-400">.</span>
+            Alejandro
           </a>
           <p className="mt-2 max-w-xs text-sm text-slate-400">
             Desarrollador Web Junior especializado en React, Next.js,
